@@ -18,3 +18,6 @@ Este repositorio permite practicar el trabajo organizado con control de versione
 
 ## Cambios de la rama
 Esta sección fue agregada desde la rama feature/documentacion.
+
+## Cambio que se va a revertir
+Esta sección se agregará temporalmente para practicar git revert.
