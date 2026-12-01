@@ -14,3 +14,6 @@ Esta sección fue agregada desde la rama `feature/documentacion`.
 
 ## Sincronización
 Este cambio se realizó desde una copia clonada del repositorio.
+
+## Sincronización desde GitHub
+Cambio publicado desde un clon del repositorio.
