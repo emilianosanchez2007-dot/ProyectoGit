@@ -8,3 +8,7 @@ Repositorio de práctica para aprender control de versiones con Git y sincroniza
 
 ## Equipo de trabajo
 Este repositorio permite practicar el trabajo organizado con control de versiones.
+
+## Funcionalidades planeadas
+- Documentar los cambios del proyecto.
+- Mantener un historial de versiones.
